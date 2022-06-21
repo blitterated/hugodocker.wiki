@@ -1,5 +1,3 @@
-# Using Docker to build a blog with Hugo
-
 Uses Arch because that distro has the most up to date versions of Hugo available.
 
 ## Start from scratch with Arch
