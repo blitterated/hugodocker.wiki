@@ -1,4 +1,4 @@
-This if for the setup of __this__ repo, not project repos using this tool.
+This is for the setup of _this_ repo, not project repos using this tool.
 
 ### setup src/ directory
 
